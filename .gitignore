@@ -1,0 +1,47 @@
+# ====================
+# BACKEND (Node.js)
+# ====================
+node_modules/
+.env
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+dist/
+build/
+
+# IDEs y editores
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# ====================
+# FRONTEND (HTML/JS)
+# ====================
+# No aplica normalmente .gitignore, pero si usas herramientas...
+# Descomenta si usas herramientas como Webpack, React, etc.
+
+# /dist
+# /build
+# .cache/
+
+# ====================
+# SISTEMA
+# ====================
+.DS_Store
+Thumbs.db
+
+# ====================
+# EXPORTACIONES BASE DE DATOS
+# ====================
+# Permitir .sql si quieres compartir estructura de BD
+# Pero puedes ignorarlos si son grandes o privados
+# *.sql
+
+# ====================
+# LOGS TEMPORALES
+# ====================
+*.log
+logs/
+*.sqlite
+*.db
